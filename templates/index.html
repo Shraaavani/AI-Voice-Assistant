@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Voice Assistant</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+
+            <div class="header-content">
+
+                <h1>🤖 AI Voice Assistant</h1>
+
+                <button id="newChatBtn">
+                    New Chat
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Chat Area -->
+        <main id="chat">
+
+            <div id="welcome" class="message assistant">
+
+                <div class="bubble">
+                    <!-- Welcome message is added from JavaScript -->
+                </div>
+
+            </div>
+
+        </main>
+
+        <!-- Input Area -->
+        <footer class="input-area">
+
+            <input
+                type="text"
+                id="message"
+                placeholder="Type your message..."
+                autocomplete="off">
+
+            <button id="micBtn" onclick="startListening()">
+                🎤
+            </button>
+
+            <button id="sendBtn" onclick="sendMessage()">
+                ➤
+            </button>
+
+        </footer>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+
+</html>
