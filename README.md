@@ -21,10 +21,9 @@ Weather- <img width="1920" height="1020" alt="image" src="https://github.com/use
 Day-date-time- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/c0dd293f-68f4-4460-a691-deb8583a963d" />
 Email sender- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/95b3922e-8cd0-46b5-a8dc-a509dea11e4f" />
 Memory- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/58c5bce2-4147-4c0c-a5e9-0c0548b9bf6f" />
-News- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/2b9fcc79-f7c4-4cdf-a928-0d1f9e0dc7e3" />
+News- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/d52a3303-e57b-4350-be21-806c1aa4343d" />
 Reminder- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/a16fbbd6-fe6b-4f27-939c-cdaf198d2e39" />
-System-control- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/7d0f62e2-910b-4d05-82a2-579019a73f53" />
-
+System-control- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/4da500e8-1d1d-4455-894e-d8ccef18628e" />
 
 ---
 
