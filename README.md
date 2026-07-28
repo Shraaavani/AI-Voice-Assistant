@@ -3,10 +3,28 @@
 An intelligent web-based AI Voice Assistant built using **Python**, **Flask**, and **Google Gemini AI**. It provides natural language conversations along with useful utilities like weather updates, latest news, reminders, memory management, email sending, voice interaction, and more through a modern chat interface.
 
 ---
+# 🎥 Demo Video
+
+Watch the complete project demonstration:
+
+[▶️ Watch AI Voice Assistant Demo](https://www.youtube.com/watch?v=c2sKr_O1Jmg)
+
+---
 
 ## 📸 Project Preview
 
-> *(Screenshots will be added here later.)*
+Screenshots added here:
+
+Home page- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/8b75bbd7-cc8c-49de-a3ed-d99bb4d3b69e" />
+AI-Chat Interface- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/c8bceed8-8907-4783-a742-bb82b3a6db49" />
+Weather- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/a703a9aa-1af2-48fa-b3fd-56f19374c367" />
+Day-date-time- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/c0dd293f-68f4-4460-a691-deb8583a963d" />
+Email sender- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/95b3922e-8cd0-46b5-a8dc-a509dea11e4f" />
+Memory- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/58c5bce2-4147-4c0c-a5e9-0c0548b9bf6f" />
+News- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/2b9fcc79-f7c4-4cdf-a928-0d1f9e0dc7e3" />
+Reminder- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/a16fbbd6-fe6b-4f27-939c-cdaf198d2e39" />
+System-control- <img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/7d0f62e2-910b-4d05-82a2-579019a73f53" />
+
 
 ---
 
