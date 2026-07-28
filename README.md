@@ -9,6 +9,11 @@ Watch the complete project demonstration:
 
 [▶️ Watch AI Voice Assistant Demo](https://www.youtube.com/watch?v=c2sKr_O1Jmg)
 
+## 🚀 Live Demo
+
+🔗 **Try the AI Voice Assistant here:**  
+https://ai-voice-assistant-gbd8.onrender.com
+
 ---
 
 ## 📸 Project Preview
